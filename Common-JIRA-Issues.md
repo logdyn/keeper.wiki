@@ -1,0 +1,2 @@
+- Worklog must not be null / You must indicate the time spent working
+   - This indicates the duration of a task is less than 1 minute
